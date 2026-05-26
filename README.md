@@ -1,4 +1,4 @@
-# Multi-Agent Problem Solver
+# AgentFlow: Multi-Agent Problem Solver
 
 A Generative AI-powered multi-agent system that collaboratively solves complex problems using **4 specialized agents** powered by **Google Gemini 2.5 Flash**.
 
